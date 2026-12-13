@@ -3,3 +3,6 @@
 - [[Home]]
 - [[Getting-Started]]
 - [[How-It-Works]]
+- [[Architecture]]
+- [[Examples]]
+- [[Troubleshooting]]
